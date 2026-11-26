@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 
 public class MultiplicationFormula {
@@ -7,6 +6,14 @@ public class MultiplicationFormula {
         Scanner scanner = new Scanner(System.in);
 
         // Write your program here
+        System.out.println("Give the first number:");
+        int num1 = Integer.parseInt(scanner.nextLine());
+
+        System.out.println("Give the second number:");
+        int num2 = Integer.parseInt(scanner.nextLine());
+
+        System.out.println(num1 + " * " + num2 + " = " + (num1 * num2));
+
 
     }
 }
