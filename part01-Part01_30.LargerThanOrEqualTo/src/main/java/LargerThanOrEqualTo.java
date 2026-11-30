@@ -6,15 +6,15 @@ public class LargerThanOrEqualTo {
         Scanner scan = new Scanner(System.in);
 
         System.out.println("Give the first number:");
-        int num1 = Integer.parseInt(scan.nextLine());
+        int first = Integer.valueOf(scan.nextLine());
 
         System.out.println("Give the second number:");
-        int num2 = Integer.parseint(scan.nextLine());
+        int second = Integer.valueOf(scan.nextLine());
 
-        if (num1 > num2) {
-            System.out.println("Greater number is: " + num1);
-        } else if (num1 < num2) {
-            System.out.println("Greater number is: " + num2);
+        if (first > second) {
+            System.out.println("Greater number is: " + first);
+        } else if (second > first) {
+            System.out.println("Greater number is: " + second);
         } else {
             System.out.println("The numbers are equal!");
         }
